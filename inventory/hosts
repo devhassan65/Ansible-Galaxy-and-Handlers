@@ -1,0 +1,6 @@
+[ubuntu_servers]
+server1 ansible_host=52.207.221.117 ansible_user=ubuntu 
+
+[amazon_servers]
+server2 ansible_host=54.221.93.99 ansible_user=ec2-user 
+
